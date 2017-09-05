@@ -1,11 +1,11 @@
 # Planejamento inicial
 
-## Introdução
+## 1 - Introdução
  Neste documento contém o planejamento inicial do trabalho que será desenvolvido na disciplina de Melhoria de processo de __software__ (MPS) pela equipe Amigos du Dudu.
 
 O contexto do projeto está intrisicamente ligado a empresa __SoftWay__ e seus processos ligados ao desenvolvimento de __software__. 
 
-## Planejamento do trabalho
+## 2 - Planejamento do trabalho
 
 O desenvolvimento do projeto está centrado nas três primeiras etapas do ciclo IDEAL.
 
@@ -34,7 +34,7 @@ Como último passo para o projeto da disciplina, essa etapa visa a definição d
 - Priorizar pontos de melhorias
 - Planejar ações
 
-### Processos que serão analizados pela equipe
+## 3 - Processos que serão analizados pela equipe
 * Gerência de Configuração
 * Gerência de Projeto
 * Gerência de riscos
