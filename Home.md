@@ -1,6 +1,6 @@
 # MPS
 
-Wiki mantida para organizar o grupo e documentar o trabalho realizado.
+Wiki mantida para organizar o grupo e documentar o trabalho realizado na disciplina de Melhoria de Processo de Software.
 
 # Organização
 
