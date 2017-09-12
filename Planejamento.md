@@ -34,7 +34,7 @@ Como último passo para o projeto da disciplina, essa etapa visa a definição d
 - Priorizar pontos de melhorias
 - Planejar ações
 
-## 3 - Processos que serão analizados pela equipe
+## 3 - Processos que serão analisados pela equipe
 * Gerência de Configuração
 * Gerência de Projeto
 * Gerência de riscos
