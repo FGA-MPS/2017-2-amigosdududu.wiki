@@ -4,6 +4,8 @@
 
 Wiki mantida para organizar o grupo e documentar o trabalho realizado na disciplina de Melhoria de Processo de Software.
 
+Navegue pelas páginas da Wiki pela barra ao lado
+
 # Organização
 
 ## Integrantes
