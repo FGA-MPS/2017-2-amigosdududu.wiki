@@ -1,10 +1,12 @@
-# MPS
+# Melhoria de Processo de Software
+
+## Engenharia de Software - Universidade de Brasília - Faculdade do Gama
 
 Wiki mantida para organizar o grupo e documentar o trabalho realizado na disciplina de Melhoria de Processo de Software.
 
 # Organização
 
-# Integrantes
+## Integrantes
 
 |Nome|Github|
 |---|------|
